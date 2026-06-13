@@ -1,0 +1,11 @@
+Car_Model,Year,Price,Units_Sold,Region
+Toyota Corolla,2022,1200000,150,South
+Toyota Camry,2022,1800000,120,North
+Toyota Innova,2023,2200000,90,East
+Toyota Fortuner,2023,3500000,70,West
+Toyota Glanza,2024,900000,180,South
+Toyota Urban Cruiser,2024,1400000,110,North
+Toyota Corolla,2024,1250000,160,East
+Toyota Camry,2024,1900000,100,West
+Toyota Innova,2024,2300000,95,South
+Toyota Fortuner,2024,3600000,80,North
